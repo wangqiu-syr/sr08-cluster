@@ -2,8 +2,9 @@ cff-version: 1.2.0
 message: "If you use the report, its results or the code, please cite this release. Please also cite Stuart and Rubin (2008), the SR08 engine (sr08-replication) and the single-level study (sr08-kelley-method)."
 type: software
 title: "Local/Non-Local Matching with Clustered Data: Extending the Stuart–Rubin Design to Schools"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-24"
+doi: "10.5281/zenodo.25607155"  # all versions (concept DOI); v1.0.0: 10.5281/zenodo.25607156
 # Zenodo reads a single license string. The code is MIT (LICENSE); the report text and
 # figures are CC BY 4.0 (LICENSE-report).
 license: MIT

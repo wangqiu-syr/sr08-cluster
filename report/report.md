@@ -228,7 +228,7 @@ The simulation was written in R and ran on up to 13 parallel workers. A replay o
   - The offset error of q equals the weighted sum of the offsets in Equation 2, to within 4 × 10⁻¹⁵ in every setting with τ² > 0.
   - deff_T computed from the weights equals n Var_k(φ_k)/(φ(1 − φ)), the first form in Equation 6, to within 4 × 10⁻¹⁵.
 
-Code, settings and summary results are available at https://github.com/wangqiu-syr/sr08-cluster (https://doi.org/[Zenodo DOI]).
+Code, settings and summary results are available at https://github.com/wangqiu-syr/sr08-cluster (v1.0.0: https://doi.org/10.5281/zenodo.25607156).
 
 ## 3. Results
 

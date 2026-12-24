@@ -2,7 +2,7 @@
 
 **Report:** *Local/Non-Local Matching with Clustered Data: Extending the Stuart–Rubin Design to Schools*
 
-Qiu Wang, Syracuse University · Version 1.0.0 · December 2026 · DOI [to add] · **[Read the report](report/report.md)** ([PDF](report/report.pdf))
+Qiu Wang, Syracuse University · Version 1.0.1 · December 2026 · DOI [10.5281/zenodo.25607155](https://doi.org/10.5281/zenodo.25607155) · **[Read the report](report/report.md)** ([PDF](report/report.pdf))
 
 ![R 4.5.1](https://img.shields.io/badge/R-4.5.1-276DC3?logo=r&logoColor=white)
 ![Study design: ADEMP](https://img.shields.io/badge/study_design-ADEMP-5B3A8C)
@@ -77,6 +77,7 @@ The study follows the ADEMP structure (Morris et al., 2019; Siepe et al., 2024).
 
 ```
 README.md                 this file: the replication guide
+CITATION.cff              citation metadata
 LICENSE                   MIT, for the code
 LICENSE-report            CC BY 4.0, for the report text and figures
 R/
@@ -95,6 +96,7 @@ results/
 checks/                   pooled_gap.R, pooled_gap.csv: the offset gap under pooled matching
 report/
   report.md               the study
+  report.pdf              the same report as a PDF
   tables.md               Tables 1–4, written by report/R/tables.R
   F0_simulation_flowchart.py, F0_simulation_flowchart.png    Figure 1
   figures/                figure1_anatomy … figure4_aim3_confounding (.png, .pdf): Figures 2–5
@@ -199,7 +201,7 @@ Code, documentation and analyses were developed with Claude (Anthropic) as a cod
 
 ## How to cite
 
-Report and code: Wang, Q. (2026). *Local/Non-Local Matching with Clustered Data: Extending the Stuart–Rubin Design to Schools* (Version 1.0.0) [Computer software and report]. Zenodo. [DOI to add]
+Report and code: Wang, Q. (2026). *Local/Non-Local Matching with Clustered Data: Extending the Stuart–Rubin Design to Schools* (Version 1.0.1) [Computer software and report]. Zenodo. https://doi.org/10.5281/zenodo.25607155 (all versions)
 
 Please also cite Stuart and Rubin (2008), the engine and the single-level study:
 
