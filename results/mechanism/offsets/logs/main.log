@@ -1,0 +1,3 @@
+2026-11-13 00:27:00 start: 432 settings, 432 to run on 13 workers, reps = 2000, J = 50, nboot = 200, seed = 2008
+2026-11-13 02:11:26 start: 432 settings, 267 to run on 13 workers, reps = 2000, J = 50, nboot = 200, seed = 2008
+2026-11-13 04:19:09 finished: 432/432 settings on disk
