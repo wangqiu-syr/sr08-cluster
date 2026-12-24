@@ -1,6 +1,8 @@
 # Local/Non-Local Matching with Clustered Data: Extending the Stuart–Rubin Design to Schools
 
-Qiu Wang, Syracuse University
+[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Version 1.0.1 · December 2026 · Code and data: https://github.com/wangqiu-syr/sr08-cluster (v1.0.0: https://doi.org/10.5281/zenodo.25607156)
+
+Text and figures: [CC BY 4.0](../LICENSE-report). Code: [MIT](../LICENSE). How to reproduce every number: the [README](../README.md).
 
 
 ## Abstract
